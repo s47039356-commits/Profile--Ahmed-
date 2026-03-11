@@ -117,13 +117,24 @@
                                                                                                                                                                                 transition: opacity 0.4s ease-in-out, transform 0.4s ease-in-out;
                                                                                                                                                                                     opacity: 1;
                                                                                                                                                                                     }
-
+[lang="en"] trading-card,trading-logo {
+    text-align: left;
+    align-items: flex-end; /* بيودي كل حاجة الناحية التانية (اليسار) */
+}
                                                                                                                                                                                     /* كلاس هنضيفه بالـ JS وقت التبديل عشان يعمل تأثير الاختفاء */
                                                                                                                                                                                     .fade-out {
                                                                                                                                                                                         opacity: 0 !important;
                                                                                                                                                                                             transform: scale(0.9); /* حركة تصغير بسيطة مع الاختفاء */
                                                                                                                                                                                             }
-
+.trading-logo {
+    width: 75px; /* حجم كبير وواضح */
+    height: 75px;
+    object-fit: contain;
+    margin-bottom: 20px;
+    /* صبغة زرقاء فاتحة تخلي اللوجو كله ينطق باللون ده */
+    filter: brightness(0) saturate(100%) invert(67%) sepia(97%) saturate(2282%) hue-rotate(145deg) brightness(107%) contrast(106%) !important;
+    
+} 
                                                                                                                                                                                             </style>
                                                                                                                                                                                             </head>
                                                                                                                                                                                             <body data-theme="dark">
@@ -145,7 +156,7 @@
 
                                                                                                                                                                                                                                                                                <div class="hero-content">
                                                                                                                                                                                                                                                                                            <h1 class="ar">احمد العارف </h1><h1 class="en"> Ahmed Elarif</h1>
-                                                                                                                                                                                                                                                                                                       <p class="ar"> ارائد اعمال <br>phoenix mindset <br>From zero to Limitless</p>
+                                                                                                                                                                                                                                                                                                       <p class="ar"> رائد اعمال <br>phoenix mindset <br>From zero to Limitless</p>
                                                                                                                                                                                                                                                                                                                    <p class="en">entrepreneur<br>phoenix mindset<br>From zero to Limitless</p>
                                                                                                                                                                                                                                                                                                                                
                                                                                                                                                                                                                                                                                                                                            <div class="btn-group">
@@ -163,7 +174,26 @@
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        <h2 style="text-align: center;" class="ar">مجالات الخبرة في التداول</h2>
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <h2 style="text-align: center;" class="en">Trading Fields of Expertise</h2>
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             <div class="trading-grid">
+    <div class="trading-card">
+        <!-- اللوجو فوق -->
+        <img src="https://image2url.com/r2/default/images/1773190351637-b14dd3c2-4576-4bf3-885e-ca33947861ca.png" class="trading-logo">
+
+        <!-- العنوان -->
+        <h4 class="ar">مؤسس مجتمع Phoenix</h4>
+        <h4 class="en">Phoenix Community – Founder</h4>
+
+        <!-- الوصف -->
+        <p class="ar">
+            مؤسس مجتمع Phoenix المتخصص في تعليم التداول وتطوير المتداولين.
+            يقدم الفريق محتوى تعليمي، تحليلات للسوق، ودعم مستمر لمساعدة الأعضاء على فهم الأسواق وبناء مهارات تداول قوية.
+        </p>
+        <p class="en">
+            Founder of the Phoenix Community specialized in trading education and trader development.
+            The team provides educational content, market analysis, and continuous support to help members understand the markets and build strong trading skills.
+        </p>
+    </div>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             </div>
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              <div class="trading-grid">
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      <div class="trading-card">
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  <i class="fas fa-chart-line"></i>
